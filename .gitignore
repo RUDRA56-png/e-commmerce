@@ -1,0 +1,18 @@
+# Backend secrets
+ecommerce-backend/src/main/resources/application.properties
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Java
+ecommerce-backend/target/
+
+# React
+ecommerce-frontend/node_modules/
+ecommerce-frontend/dist/
+
+# IDE
+.idea/
+.vscode/
