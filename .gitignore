@@ -1,5 +1,5 @@
-# Backend secrets
-ecommerce-backend/src/main/resources/application.properties
+# Backend local secrets
+ecommerce-backend/src/main/resources/application-local.properties
 
 # Environment files
 .env
